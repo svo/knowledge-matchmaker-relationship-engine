@@ -16,6 +16,7 @@ from knowledge_matchmaker_relationship_engine.infrastructure.security.basic_auth
 )
 
 os.environ.setdefault("CHROMA_DATA_PATH", tempfile.mkdtemp())
+os.environ.setdefault("OPENAI_API_KEY", "test-openai-api-key")
 
 
 @pytest.fixture
